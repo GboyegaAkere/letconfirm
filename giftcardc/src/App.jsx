@@ -4,7 +4,7 @@ import Header from './components/Header'
 import AnnouncementBar from './components/Announcementbar'
 import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
-import HubSpot from './components/HubSpot'
+// import HubSpot from './components/HubSpot'
 
 const App = () => {
   return (
