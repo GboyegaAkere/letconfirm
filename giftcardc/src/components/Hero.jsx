@@ -378,7 +378,7 @@ export default function Hero() {
         whileTap={{ scale: 0.97 }}
         className="flex items-center gap-2.5 bg-gray-900 text-white text-sm font-medium px-6 py-3 rounded-full no-underline z-10"
       >
-        Verify your Card 
+       Confirm your card
 
         <span className="w-5 h-5 bg-white rounded-full flex items-center justify-center">
           <span className="text-gray-900 text-[11px] font-bold">→</span>
