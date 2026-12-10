@@ -42,7 +42,7 @@ const Logo = () => (
       </svg>
     </div>
     <span className="text-[17px] font-bold tracking-tight" style={{ color: "#0a0a0a" }}>
-      Valid<span style={{ color: "#e8503a" }}>Gifts</span>
+      Card<span style={{ color: "#e8503a" }}>Comfirm</span>
     </span>
   </div>
 );

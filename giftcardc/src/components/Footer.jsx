@@ -116,7 +116,7 @@ export default function Footer() {
                 </svg>
               </div>
               <span className="text-[16px] font-bold text-white">
-                Valid<span className="text-[#e8503a]">Gifts</span>
+                Card<span className="text-[#e8503a]">Comfirm</span>
               </span>
             </a>
 

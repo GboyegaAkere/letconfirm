@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -41,18 +42,8 @@ export default function Header() {
                 strokeWidth="1.5"
               />
               <path d="M2 7h12" stroke="#fff" strokeWidth="1.5" />
-              <path
-                d="M5 4V3"
-                stroke="#fff"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-              />
-              <path
-                d="M11 4V3"
-                stroke="#fff"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-              />
+              <path d="M5 4V3" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
+              <path d="M11 4V3" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </div>
 
@@ -60,7 +51,7 @@ export default function Header() {
             className="text-[17px] font-bold tracking-tight"
             style={{ color: "#0a0a0a" }}
           >
-            Valid<span style={{ color: "#e8503a" }}>Gifts</span>
+            Card<span style={{ color: "#e8503a" }}>Confirm</span>
           </span>
         </a>
 
@@ -98,16 +89,18 @@ export default function Header() {
           </motion.a>
         </div>
 
-        {/* Mobile toggle */}
+        {/* Mobile Toggle */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           className="md:hidden text-gray-700 p-1"
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
         >
           {menuOpen ? "✕" : "☰"}
         </button>
       </div>
 
-      {/* Mobile menu */}
+      {/* Mobile Menu */}
       <AnimatePresence>
         {menuOpen && (
           <motion.div
@@ -133,7 +126,8 @@ export default function Header() {
 
               <a
                 href="#moveToForm"
-                className="mt-2 flex items-center justify-center gap-2 bg-gray-900 text-white text-sm font-medium px-4 py-2.5 rounded-full"
+                onClick={() => setMenuOpen(false)}
+                className="mt-2 flex items-center justify-center gap-2 bg-gray-900 text-white text-sm font-medium px-4 py-2.5 rounded-full no-underline"
               >
                 Verify Card <span>→</span>
               </a>
